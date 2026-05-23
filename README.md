@@ -12,16 +12,16 @@ Architecture
 Source Files (CSV) → AWS S3 → PySpark ETL Pipeline → Validation & Transformation → Analytical Data Marts → Parquet Output → Reporting & Analytics
 
 Technologies Used
-PySpark
-Python
-AWS S3
-Spark SQL
-MySQL
-Parquet
-AWS SDK (Boto3)
-ETL Pipelines
-Data Validation
-Window Functions
+PySpark,
+Python,
+AWS S3,
+Spark SQL,
+MySQL,
+Parquet,
+AWS SDK (Boto3),
+ETL Pipelines,
+Data Validation,
+Window Functions and
 Partitioning
 
 Key Features:
